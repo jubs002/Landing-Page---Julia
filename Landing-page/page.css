@@ -1,0 +1,84 @@
+*{
+    margin: 40px;
+    padding: 0px;
+    background-color: #f0ead2;
+    
+
+}
+header{
+    background-color: #f0ead2;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color:#adc178;
+}
+
+.logo{
+    width: 200px;
+}
+.titulo{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #a1c181;
+    text-align: left;
+}
+div{
+    display: flow;
+    flex-direction: column;
+    gap: 15px;
+
+}
+hr{
+    border: 1px solid #adc178;
+    width: 100%;
+    margin: auto;
+}
+.sub{
+    color: #6c584c;
+}
+
+.azu{
+color:#adc178;
+transition: 0.3s;
+}
+
+.azu:hover{
+color:#004ba8;
+}
+.ver{
+color:#adc178;
+transition: 0.3s;
+}
+
+.ver:hover{
+color:#d52941;
+}
+.ama{
+color:#adc178;
+transition: 0.3s;
+}
+.ama:hover{
+color:#ffca3a;
+}
+.verd{
+color:#adc178;
+transition: 0.3s;
+}
+.verd:hover{
+color:#005d43;
+}
+.mar{
+color:#adc178;
+transition: 0.3s;
+}
+.mar:hover{
+color:#5e503f;
+}
+footer{
+    background-color: #a98467;
+    color: #6c584c;
+    text-align: center;
+    width: 100%;
+    margin-left: 10px;
+}
